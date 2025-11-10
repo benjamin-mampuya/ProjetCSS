@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+   <link rel="shortcut icon" type="image/x-icon" href="./Images/logo.png">
+  <title>Ben Mampuya – Développeur</title>
+  <!-- Google font -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="Images/logo.png" alt="Ben Mampuya Logo" class="logo">
+        <p><br><span class="nom">BEN MAMPUYA</span> </p>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#apropos" class="nav-link">À propos</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn-contact">Contact</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <!-- liste des nmenus -->
+  <section id="accueil" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <H1>Développeur frontend spécialisé en WordPress | HTML | CSS | JavaScript | React</H1>
+        <p>Je crée des sites rapides, responsive et orientés expérience utilisateur.</p>
+        <div class="hero-links">
+          <a class="link" href="https://www.facebook.com/share/1B1Z1FGKEV/" target="_blank" rel="noopener">Facebook</a>
+          <a class="link" href="https://x.com/benmampuya247?t=SBq10VPwwWN29pIthBbPtQ&s=09" target="_blank" rel="noopener">Twitter</a>
+          <a class="link" href="https://www.instagram.com/benpulukutu?igsh=cGZzeW03a3EwMDJ0" target="_blank" rel="noopener">Instagram</a>
+          <a class="link" href="https://www.linkedin.com/in/ben-mampuya?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="link" href="https://github.com/benjamin-mampuya" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="./Images/Passeport Ben.png" alt="Photo de profil" class="profile-photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- A PROPOS -->
+  <section id="apropos" class="about">
+    <div class="container">
+      <h2>À PROPOS DE MOI</h2>
+      <p class="lead">Chaque ligne de code est une idée transformée en réalité digitale.</p>
+
+      <div class="about-grid">
+        <article>
+          <h3>#1</h3>
+          <h4>Ma Mission</h4>
+          <p>Concevoir et développer des interfaces web modernes, accessibles et performantes qui offrent une expérience fluide aux utilisateurs.</p>
+        </article>
+
+        <article>
+          <h3>#2</h3>
+          <h4>Mon Objectif</h4>
+          <p>Accompagner mes clients dans la création de sites web professionnels, esthétiques et optimisés.</p>
+        </article>
+
+        <article>
+          <h3>#3</h3>
+          <h4>Pourquoi Moi ?</h4>
+          <ul>
+            <li>Expertise technique : HTML, CSS, JavaScript, React, WordPress</li>
+            <li>Sens du détail et bonnes pratiques UX/UI</li>
+            <li>Écoute, adaptation et fiabilité</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Services</h2>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Création de sites web modernes et responsives</h3>
+          <p>Conception de sites adaptatifs (ordinateur, tablette, mobile) avec HTML, CSS et JavaScript.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>Développement WordPress & personnalisation</h3>
+          <p>Création et personnalisation de thèmes, ajout de fonctionnalités sur-mesure.</p>
+        </div>
+
+        <div class="service-card">
+          <h3>Maintenance & mise à jour</h3>
+          <p>Suivi technique, corrections de bugs et amélioration continue.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container contact-inner">
+      <div class="contact-form-wrap">
+        <h2>Entrer en contact</h2>
+        <p>Parlons des projets — Passionné par le développement front-end, je crée des sites modernes et intuitifs.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="name">Nom *</label>
+          <input id="name" name="name" type="text" required>
+
+          <label for="email">Adresse Mail *</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="budget">Budget</label>
+          <select id="budget" name="budget">
+            <option value="">Sélectionner</option>
+            <option>$500 - $1000</option>
+            <option>$1000 - $2000</option>
+            <option>$2000 - $5000</option>
+          </select>
+
+          <label for="message">Commentaire ou message *</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <!-- honeypot (anti-spam) -->
+          <input type="text" name="website" id="website" class="honeypot" tabindex="-1" autocomplete="off">
+
+          <button type="submit" class="btn-submit">Envoyer Message</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <aside class="contact-info">
+        <h3>Coordonnées</h3>
+        <p><strong>Adresse :</strong> Av. Coin du marche Virunga, Commune de Goma, N°110 Goma, RDC.</p>
+        <p><strong>Email :</strong> <a href="mailto:benmampuya247@gmail.com">benmampuya247@gmail.com</a></p>
+        <p><strong>Téléphone :</strong> +243 971 264 660 / +243 836 655 517</p>
+
+        <div class="map-placeholder">
+          <!-- optional: embed Google Maps iframe if you want -->
+          <small>Carte / localisation</small>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Ben MAMPUYA – Développeur Frontend. Portfolio de Ben MAMPUYA | Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
